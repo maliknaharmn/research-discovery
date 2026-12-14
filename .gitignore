@@ -1,0 +1,44 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments and uv artifacts
+.venv/
+venv/
+ENV/
+env/
+.uv/
+uv.lock
+
+# Testing, linting, and type checking
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Generated discovery run outputs (keep repository clean)
+out/
+runs/
+workspace_out/
+*.log
+*.tmp
+
+# Environment secrets (e.g., NCBI_API_KEY, OPENALEX_MAILTO)
+.env
+.env.*
+!.env.example
+
+# OS and editor metadata
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
