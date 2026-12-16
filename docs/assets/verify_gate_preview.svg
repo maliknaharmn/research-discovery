@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="404" viewBox="0 0 960 404" role="img" aria-label="Zero-Hallucination Verification Gate: FAIL on fabricated DOI (exit code 1) vs PASS on verified 180-work corpus (exit code 0)">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="titlebar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f2937"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="958" height="402" rx="12" ry="12" fill="url(#bg)" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Title Bar -->
+  <path d="M 13 1 H 947 A 12 12 0 0 1 959 13 V 38 H 1 V 13 A 12 12 0 0 1 13 1 Z" fill="url(#titlebar)"/>
+  <line x1="1" y1="38" x2="959" y2="38" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Window Dots -->
+  <circle cx="22" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="20" r="6" fill="#27c93f"/>
+
+  <!-- Title Text -->
+  <text x="480" y="24" text-anchor="middle" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">
+    research-discovery — Stage 5: Zero-Hallucination Citation &amp; Rubric Gate (verify)
+  </text>
+
+  <!-- ==================== BLOCK 1: FAIL ==================== -->
+  <!-- Section Pill -->
+  <rect x="24" y="54" width="242" height="22" rx="5" fill="#3b1219" stroke="#f85149" stroke-width="0.9"/>
+  <text x="34" y="69" fill="#ff7b72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="0.4">
+    1. FAKE DOI INJECTED (BLOCKED)
+  </text>
+
+  <!-- Command -->
+  <text x="24" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.8" fill="#79c0ff">
+    <tspan fill="#8b949e">$</tspan>
+    <tspan fill="#e6edf3"> uv run research_discovery.py verify </tspan>
+    <tspan fill="#79c0ff">--corpus</tspan>
+    <tspan fill="#c9d1d9"> corpus_raw.json </tspan>
+    <tspan fill="#79c0ff">--reports-dir</tspan>
+    <tspan fill="#c9d1d9"> reports/ </tspan>
+    <tspan fill="#79c0ff">--vosviewer-dir</tspan>
+    <tspan fill="#c9d1d9"> vosviewer/</tspan>
+  </text>
+
+  <!-- Fail Line -->
+  <text x="24" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.8">
+    <tspan fill="#ff7b72" font-weight="700">[verify] FAIL</tspan>
+    <tspan fill="#8b949e"> | </tspan>
+    <tspan fill="#ffa657" font-weight="600">defects=1</tspan>
+    <tspan fill="#c9d1d9">, warnings=0 | DOIs=2 (2 uniq), PMIDs=1, arXiv=1 | gaps=2, vos_files=7</tspan>
+  </text>
+
+  <!-- Defect Highlight Box -->
+  <rect x="24" y="133" width="912" height="48" rx="6" fill="#2b1116" stroke="#6e222a" stroke-width="1"/>
+  <text x="36" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.3">
+    <tspan fill="#ff7b72" font-weight="700">[DEFECT:unverified_doi]</tspan>
+    <tspan fill="#e6edf3"> reports/02_top2_research_gaps.md:15</tspan>
+  </text>
+  <text x="36" y="171" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.3">
+    <tspan fill="#8b949e">└─ </tspan>
+    <tspan fill="#ffdcd7">DOI '10.9999/fabricated.2026' is not present in any loaded raw corpus file.</tspan>
+  </text>
+
+  <!-- Exit 1 Status -->
+  <rect x="24" y="191" width="112" height="22" rx="4" fill="#da3633"/>
+  <text x="80" y="206" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">
+    EXIT CODE 1
+  </text>
+  <text x="148" y="206" fill="#f08882" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.2" font-weight="500">
+    Delivery blocked automatically — zero fabricated DOIs, PMIDs, or arXiv IDs can slip through.
+  </text>
+
+  <!-- Divider -->
+  <line x1="24" y1="230" x2="936" y2="230" stroke="#30363d" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- ==================== BLOCK 2: PASS ==================== -->
+  <!-- Section Pill -->
+  <rect x="24" y="245" width="368" height="22" rx="5" fill="#0f2d1e" stroke="#3fb950" stroke-width="0.9"/>
+  <text x="34" y="260" fill="#56d364" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="0.4">
+    2. VERIFIED RUN — URBAN HEAT ISLAND (180 WORKS)
+  </text>
+
+  <!-- Command -->
+  <text x="24" y="289" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.8">
+    <tspan fill="#8b949e">$</tspan>
+    <tspan fill="#e6edf3"> uv run research_discovery.py verify </tspan>
+    <tspan fill="#79c0ff">--corpus</tspan>
+    <tspan fill="#c9d1d9"> out/data/corpus_raw.json </tspan>
+    <tspan fill="#79c0ff">--reports-dir</tspan>
+    <tspan fill="#c9d1d9"> out/reports/</tspan>
+  </text>
+
+  <!-- Pass Line -->
+  <text x="24" y="313" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.8">
+    <tspan fill="#56d364" font-weight="700">[verify] PASS</tspan>
+    <tspan fill="#8b949e"> | </tspan>
+    <tspan fill="#56d364" font-weight="600">defects=0</tspan>
+    <tspan fill="#c9d1d9">, warnings=0 | corpus=180 works | DOIs=27 (19 uniq) | gaps=5, hyps=5, vos_files=7</tspan>
+  </text>
+
+  <!-- Pass Checks Box -->
+  <rect x="24" y="324" width="912" height="32" rx="6" fill="#0f291e" stroke="#238636" stroke-width="1"/>
+  <text x="36" y="344" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.1" fill="#7ee787">
+    ✓ 100% DOI/PMID/arXiv provenance verified   ✓ 5-axis rubric &amp; tier math exact   ✓ Markdown↔JSON &amp; 7/7 VOSviewer valid
+  </text>
+
+  <!-- Exit 0 Status -->
+  <rect x="24" y="366" width="112" height="22" rx="4" fill="#238636"/>
+  <text x="80" y="381" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">
+    EXIT CODE 0
+  </text>
+  <text x="148" y="381" fill="#7ee787" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.2" font-weight="500">
+    Certified discovery package ready — full audit trail saved to qa/verification_audit.json.
+  </text>
+</svg>
